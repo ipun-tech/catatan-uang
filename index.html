@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catatan Uang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💰 Catatan Uang</h1>
+
+    <div>
+
+    <h3>Ringkasan</h3>
+
+    <p>
+        Pemasukan:
+        Rp <span id="pemasukanTotal">0</span>
+    </p>
+
+    <p>
+        Pengeluaran:
+        Rp <span id="pengeluaranTotal">0</span>
+    </p>
+
+    <p>
+        Sisa:
+        Rp <span id="sisaTotal">0</span>
+    </p>
+<h3>📅 Periode Aktif</h3>
+
+<p id="periodeAktifText">
+    Belum ada periode aktif
+</p>
+
+<input
+type="text"
+id="periode"
+placeholder="Contoh: 5 Juni - 20 Juni">
+
+<button onclick="simpanPeriode()">
+Simpan Periode
+</button>
+
+    <h3>💰 Terima Gaji</h3>
+
+    <input
+        type="number"
+        id="gaji"
+        placeholder="Masukkan gaji">
+
+    <button onclick="terimaGaji()">
+        Simpan Gaji
+    </button>
+
+</div>
+
+    <h3>Tambah Pengeluaran</h3>
+
+    <select id="kategori">
+        <option>Makan</option>
+        <option>Nongkrong</option>
+        <option>Belanja Online</option>
+        <option>Ibu</option>
+        <option>Kakak</option>
+        <option>Internet</option>
+        <option>Listrik</option>
+        <option>Kuliah</option>
+        <option>Renang</option>
+        <option>Desain</option>
+        <option>Lainnya</option>
+    </select>
+
+    <input type="number" id="nominal" placeholder="Masukkan nominal">
+
+    <input type="text" id="catatan" placeholder="Catatan (opsional)">
+
+    <button onclick="tambahPengeluaran()">
+        Simpan
+    </button>
+    <h3>🔍 Filter Periode</h3>
+
+<select id="filterPeriode" onchange="filterPeriode()">
+    <option value="">Semua Periode</option>
+</select>
+<h3>📊 Rekap Kategori</h3>
+
+<div id="rekapKategori"></div>
+
+    <h3>Riwayat</h3>
+
+    <ul id="riwayat"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
